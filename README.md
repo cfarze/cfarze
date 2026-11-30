@@ -7,30 +7,6 @@
   </a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-## <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> About me
-
-<table>
-<tr>
-<td width="60%">
-
-- 🎓 Student at **Universidade Tuiuti do Paraná (UTP)**
-- 📊 Interested in **Data Science** and NLP
-- 🔐 Curious about **Information Security** (honeypots, ISO 27034)
-- 💻 I enjoy **building things** and turning ideas into code
-- 🌐 Studying **Computer Networks** with Cisco Packet Tracer
-- 🌱 Always learning something new
-
-</td>
-<td width="40%" align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="100%">
-
-</td>
-</tr>
-</table>
-
 ## 🚀 Areas of interest
 
 <p align="center">
@@ -50,8 +26,6 @@
   <img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
   <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
 </p>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 ## 📈 GitHub stats
 
